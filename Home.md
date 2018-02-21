@@ -17,3 +17,16 @@ Welcome to the StageAlexy wiki!
 * trello
 * sublimetext
 * mise en place xamp
+* mise en place du projet de stage + décomposition
+
+20180220:
+
+* Création UseCastList
+* Création StructureSiteList
+* compréhension et maîtrise de l'include
+* outil Framapad
+* tutos openclassrooms
+* création liste produits
+
+20180221:
+
