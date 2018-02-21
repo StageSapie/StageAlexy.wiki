@@ -1,7 +1,7 @@
 Welcome to the StageAlexy wiki!
 
 
-[history](history)
+(ChangeLog)
 
 ## Références:
 
