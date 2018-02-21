@@ -1,7 +1,8 @@
 Welcome to the StageAlexy wiki!
 
 
-[ChangeLog](ChangeLog)
+* [Historique du projet](ChangeLog)
+* [Notes pour le développement](DevNote)
 
 ## Références:
 
