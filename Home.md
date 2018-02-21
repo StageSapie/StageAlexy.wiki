@@ -1,7 +1,7 @@
 Welcome to the StageAlexy wiki!
 
 
-(ChangeLog)
+[ChangeLog](ChangeLog)
 
 ## Références:
 
