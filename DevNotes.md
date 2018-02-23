@@ -1,5 +1,14 @@
 # Notes sur le développement
 
+## usage git
+git clone
+git pull
+git commit
+git push
+
+## config php
+display_error = On # dans le php.ini
+
 ## Include head
 
 au départ, on inclut head.php en affectant une variable dans la page appelante (là où on écrit l'include).
